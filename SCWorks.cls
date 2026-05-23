@@ -878,12 +878,15 @@ C\cyro\cyrd\cyre\cyrr\cyrzh\cyra\cyrn\cyri\cyre\ \cyrr\cyra\cyrb%
 {
 \thispagestyle{empty}
 \shapka
-
+\vspace{1cm}
+\begin{flushright}
+    Кафедра информатики и программирования
+\end{flushright}
 \vspace{3cm}
 {\centering
-\textbf{\MakeUppercase{\@title}}
-\\[0.3cm]
 {\@workname}
+\\[0.3cm]
+\textbf{\MakeUppercase{\@title}}
 
 }
 
@@ -898,8 +901,8 @@ C\cyro\cyrd\cyre\cyrr\cyrzh\cyra\cyrn\cyri\cyre\ \cyrr\cyra\cyrb%
 \vfill
 
 \noindent
-\CYRP\cyrr\cyro\cyrv\cyre\cyrr\cyre\cyrn\cyro:\\
-\signature{\@satitle}{\@saname}
+% \CYRP\cyrr\cyro\cyrv\cyre\cyrr\cyre\cyrn\cyro:\\
+% \signature{\@satitle}{\@saname}
 
 \vfill
 {\centering{\cyr\CYRS\cyra\cyrr\cyra\cyrt\cyro\cyrv\ \@date}

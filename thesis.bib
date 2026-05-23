@@ -1,91 +1,111 @@
-% Пример оформления библиографии для ugost2003
-
-% Книга
-% Необходимые поля:
-% - Название (title)
-% - Автор(ы) (author, разделяются c помощью "and")
-% - Город издательства (address)
-% - Наименование издательства (publisher)
-% - Год издания (year)
-% - Общее кол-во страниц (numpages, опционально, либо везде ставить, либо нет)
-% Пример оформления русской книги
-@book{henrick2017ml,
-  title      = {Машинное обучение},
-  author     = {Хенрик, Б. and Джозеф, Р. and Марк, Ф.},
-  publisher  = {Издательский дом Питер},
-  address    = {Санкт"=Петербург},
-  year       = {2017},
-  language   = {russian}  
-}
-
-% Пример оформления английской книги
-@book{human_earing,
-  title     = {Auditory Neuroscience: Making sense of sound},
-  author    = {Schnupp, Jan and Nelken, Israel--Junior and King, Andrew},
-  publisher = {MIT press},
-  address   = {New York},
-  year      = {2011},
-}
-
-
-% Статья
-% Необходимые поля:
-% - Название статьи (title)
-% - Автор(ы) (author, разделяются c помощью "and")
-% - Название журнала (journal)
-% - Идентификационные данные (хотя бы одно из):
-%   - Том (volume)
-%   - Номер (number)
-%   - Выпуск
-% - Год издания (year)
-% - Страницы (диапазон в журнале) (pages)
-%     Замеч.: страницы всегда оформляются интервалом даже если статья на одну страницу
-
-% Пример оформления статьи на английском языке
-@article{attention,
-  title    = {Attention is all you need},
-  author   = {Vaswani, Ashish and Shazeer, Noam and Parmar, Niki and Uszkoreit, Jakob and Jones, Llion and Gomez, Aidan N and Kaiser, {\L}ukasz and Polosukhin, Illia},
-  journal  = {Advances in neural information processing systems},
-  volume   = {30},
-  number   = {2},
-  pages    = {14--14},
-  year     = {2017}
-}
-
-% Пример оформления статьи на русском языке
-@article{classification_sound,
-  title        = {Классификация музыкальных композиций по исполнителям на основе машинного обучения},
-  author       = {Н. С. Лысенко and Т. А. Приходько},
-  journal      = {Прикладная математика: современные проблемы математики, информатики и моделирования},
-  volume       = {2},
-  pages        = {121--227},
-  year         = {2020},
-  language     = {russian}
-}
-
-% Электронный ресурс
-% Необходимые поля:
-% - URL (url)
-% - Заголовок с экрана (title)
-% - Дата обращения (urldate, не позднее официальной даты сдачи работы)
-% - Язык заголовка с экрана (note)
-% Для электронных ресурсов лучше оставлять language = {russian}
-% вне зависимости от реального языка источника
-
-% Пример оформления электронного источника на английском языке
-@online{docker-docs,
-  title={Docker Docs},
-  url = {https://docs.docker.com/},
-  urldate = {27.05.2023},
-  note = {Загл. с экр. Яз. англ.},
+% ---------------------- 1. Приказ Минтруда ----------------------
+@online{prikaz531n,
+  title   = {Приказ Министерства труда и социальной защиты РФ от 02.08.2021 №~531н «Об утверждении профессионального стандарта "Специалист по тестированию программного обеспечения"»},
+  url     = {https://www.consultant.ru/document/cons_doc_LAW_394702/},
+  urldate = {27.04.2026},
   language = {russian}
 }
 
-% Пример оформления электронного источника на русском языке
-@online{fkn,
-  title = {Курс <<Машинное обучение>> на ФКН ВШЭ},
-  url = {https://github.com/esokolov/ml-course-hse},
-  urldate = {25.05.2024},
-  note = {Загл. с экр. Яз. рус.},
+% ---------------------- 2. Профессиональный стандарт 06.015 ----------------------
+@online{profstandart,
+  title   = {Профессиональный стандарт 06.015 «Специалист по информационным системам»},
+  url     = {https://profstandart.rosmintrud.ru/},
+  urldate = {27.04.2026},
+  language = {russian}
+}
+
+% ---------------------- 3. Куликов С.С. (электронный курс) ----------------------
+@book{kulikov,
+  title   = {Тестирование программного обеспечения. Базовый курс},
+  author  = {Куликов, С.~С.},
+  publisher = {EPAM Systems},
+  address = {М.},
+  year    = {2015--2025},
+  url     = {https://svyatoslav.biz/software_testing_book/},
+  urldate = {15.05.2026},
+  language = {russian}
+}
+
+% ---------------------- 4. Майерс Г. (книга) ----------------------
+@book{mayers,
+  title     = {Искусство тестирования программ},
+  author    = {Майерс, Г.},
+  publisher = {Вильямс},
+  address   = {М.},
+  year      = {2017},
+  language  = {russian}
+}
+
+% ---------------------- 5. Канер С. и др. (книга) ----------------------
+@book{kaner,
+  title     = {Тестирование программного обеспечения},
+  author    = {Канер, С. and Фолк, Д. and Нгуен, Е.~К.},
+  publisher = {ДиаСофт},
+  address   = {К.},
+  year      = {2001},
+  language  = {russian}
+}
+
+% ---------------------- 6. Шнайдер О. (статья на Хабре) ----------------------
+@online{shnaider,
+  title   = {Что происходит с QA в 2026 году: результаты опроса 800+ специалистов},
+  author  = {Шнайдер, О.},
+  url     = {https://habr.com/ru/companies/avito/articles/1026786/},
+  urldate = {28.04.2026},
+  language = {russian}
+}
+
+% ---------------------- 7. SuperJob Research (исследование) ----------------------
+@online{superjob,
+  title   = {Мониторинг зарплат в IT: QA vs разработка},
+  author  = {{SuperJob Research}},
+  year    = {2025--2026},
+  url     = {https://www.superjob.ru/research/},
+  urldate = {15.05.2026},
+  language = {russian}
+}
+
+% ---------------------- 8. Коммерсантъ (статья в газете) ----------------------
+@article{kommersant,
+  title   = {Спрос на QA-специалистов растёт, но конкуренция в отрасли крайне высока},
+  journal = {Коммерсантъ},
+  date    = {2025-09-04},
+  url     = {https://www.kommersant.ru/doc/8009126},
+  note    = {дата обращения: 29.04.2026},
+  language = {russian}
+}
+
+% ---------------------- 9. HeadHunter (сайт) ----------------------
+@online{hhru,
+  title   = {HeadHunter (hh.ru) — официальный сайт},
+  url     = {https://hh.ru/},
+  urldate = {15.05.2026},
+  language = {russian}
+}
+
+% ---------------------- 10. HeadHunter (страница профессии) ----------------------
+@online{hhcareer,
+  title   = {Профессия Тестировщик: зарплата, требования к должности, вакансии, обучение},
+  author  = {{HeadHunter}},
+  url     = {https://career.hh.ru/profession/72},
+  urldate = {29.04.2026},
+  language = {russian}
+}
+
+% ---------------------- 11. Башкиров Б. (статья на Хабре) ----------------------
+@online{bashkirov,
+  title   = {Что должен уметь тестировщик в 2026 году},
+  author  = {Башкиров, Б.},
+  url     = {https://habr.com/ru/articles/943414/},
+  urldate = {29.04.2026},
+  language = {russian}
+}
+
+% ---------------------- 12. Stepik (курс) ----------------------
+@online{stepik,
+  title   = {Курс «Тестирование ПО с нуля до специалиста»},
+  author  = {{Stepik}},
+  url     = {https://stepik.org/course/116411/promo},
+  urldate = {29.04.2026},
   language = {russian}
 }
